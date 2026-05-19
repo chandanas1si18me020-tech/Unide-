@@ -366,7 +366,7 @@ with st.sidebar:
         st.divider()
         st.markdown(
             f"<p style='color:rgba(255,255,255,0.5);font-size:11px;line-height:1.8;'>"
-            f"📍 {store.get('address','')}<br>"
+            f" {store.get('address','')}<br>"
             f"Store ID: {store['store_id']}<br>"
             f"Floor: {int(store['floor_size'])} m²<br>"
             f"Replenishment: {store['replenishment']}x / week<br>"
